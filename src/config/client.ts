@@ -79,7 +79,7 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Ian Ripper", rating: 5, text: "Wonderful people, very friendly and professional. ", date: "5 years ago" },
+    { name: "Ian Ripper", rating: 5, text: "Wonderful people, very friendly and professional.", date: "5 years ago", badge: "Local Guide" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
